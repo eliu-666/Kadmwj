@@ -12,7 +12,7 @@ while conversion <= 99 % Stop calculation when the conversion rate reaches 99%
     [gp] = UpdatePoconductancePoiseuille(p, Nt, rthroat,NT,At,L_throat,Tt,Lt);
     C = zeros(NP,1);
     for i = 1:NP
-        C(i) = (Vpore(i).*p.MCO2)./(8.314.*Tpore(i));
+        C(i) = (Vpore(i).*p.MCO2)./(8.3145.*Tpore(i));
     end
     gp = 1.*gp;
     for i = 1:Np
